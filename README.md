@@ -1,5 +1,21 @@
-# 💫 About Me:
-I'm currently working on building agentic ai workflow automation handling<br>I'm looking to collaborate on Open source projects or anything related to Python<br>I am currently learning Go,TypeScript, OpenTofu/Terraform and Google ADK<br>I need help with learning GitOps with ArgoCD<br>Ask me about ADK tools and building multi agent systems, You can also consider asking me anything about n8n<br>fun fact : I am a Classical Dancer (Instructor too :) <br>
+# Hi, I'm Puja 👋
+
+I am a developer focused on building **AI automation** and smarter workflows. I enjoy creating systems that handle complex tasks automatically, making processes more efficient.
+
+### 🔭 What I’m Working On
+* **AI Workflows:** Developing systems where multiple AI agents work together to get things done.
+* **Tools:** Using **n8n** and **Python** to build robust automations.
+* **Learning:** Currently expanding my skills in **Go**, **TypeScript**, and **Google ADK**.
+* **Infrastructure:** Learning how to manage code and deployments using **Terraform** and **ArgoCD**.
+
+### 🤝 Let's Connect
+* **Collaborate:** I’m looking to help out on **Python** projects or any interesting Open Source work.
+* **Discuss:** Feel free to reach out if you want to talk about **automation tools** or building with the **Google ADK**.
+
+---
+
+### 🌱 Personal
+When I’m not coding, I am a **Classical Dance instructor**. I find that the discipline required for dance translates perfectly to the logic and persistence needed for software development.
 
 
 ## 🌐 Socials:
